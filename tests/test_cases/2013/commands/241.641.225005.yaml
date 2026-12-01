@@ -1,6 +1,9 @@
 command_id: 241.641.225005
 test_cases:
 - expected_values:
+    SPARK_TP_FL_241: 253
+  response: 641056250050FD0
+- expected_values:
     SPARK_TP_FL_241: 266.75
   response: 6410562500510AC
 - expected_values:
