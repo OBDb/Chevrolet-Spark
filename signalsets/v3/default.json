@@ -402,6 +402,10 @@
 { "hdr": "7E7", "rax": "7EF", "dbg": true, "cmd": {"22": "41A5"}, "freq": 5,
   "signals": [
     {"id": "SPARK_EV_COOLANT_41A5_RAW", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Coolant sensor reading"}
+  ]},
+{ "hdr": "7E7", "rax": "7EF", "dbg": true, "cmd": {"22": "C141"}, "freq": 30,
+  "signals": [
+    {"id": "SPARK_22C141_RAW", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Raw reply 22C141, bytes 1–2"}
   ]}
 ]
 }
